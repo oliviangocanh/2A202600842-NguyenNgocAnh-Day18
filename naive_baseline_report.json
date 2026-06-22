@@ -1,0 +1,10 @@
+{
+  "aggregate": {
+    "faithfulness": 0.4367502185723019,
+    "answer_relevancy": 0.15844857849902833,
+    "context_precision": 0.4367502185723019,
+    "context_recall": 0.1430309215057322
+  },
+  "num_questions": 20,
+  "failures": []
+}
